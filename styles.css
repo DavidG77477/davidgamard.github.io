@@ -132,6 +132,12 @@ h1 {
 .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 45px; }
 .about-grid > div > p { color: color-mix(in srgb, var(--ink) 76%, var(--paper)); font-size: 13px; }
 .years-note { margin-top: 14px; max-width: 280px; }
+.education { width: min(100% - 64px, 850px); margin: 0 auto; padding: 0 0 62px; }
+.education > h2 { margin: 0 0 17px; font-size: clamp(26px, 3.5vw, 34px); letter-spacing: -.035em; }
+.education-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.education-card { min-height: 116px; padding: 17px; border: 1px solid var(--rule); border-radius: 10px; background: color-mix(in srgb, var(--paper) 73%, white); }
+.education-card h3 { margin: 0 0 10px; font-size: 14px; line-height: 1.35; letter-spacing: -.015em; }
+.education-card p { margin: 0; color: var(--muted); font-size: 11px; }
 .stack-groups { display: grid; gap: 15px; }
 .stack-groups h3 { margin: 0 0 3px; font-size: 13px; letter-spacing: -.01em; }
 .stack-teaser h3 { margin: 0 0 5px; font-size: 16px; }
@@ -176,7 +182,7 @@ h1 {
 }
 .site-footer a { display: inline-flex; align-items: center; border: 1px solid var(--rule); border-radius: 999px; padding: 6px 10px; color: inherit; }
 @media (max-width: 650px) {
-  .site-header, .site-footer, .intro, .projects, .about { width: calc(100% - 38px); }
+  .site-header, .site-footer, .intro, .projects, .about, .education { width: calc(100% - 38px); }
   .site-header { min-height: 64px; flex-wrap: wrap; padding: 10px 0; row-gap: 10px; }
   .site-header nav { width: 100%; justify-content: flex-start; gap: 3px; flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
   .site-header nav::-webkit-scrollbar { display: none; }
@@ -199,6 +205,9 @@ h1 {
   .stack-badge { gap: 5px; padding: 4px 8px; font-size: 9px; }
   .stack-badge img { width: 15px; height: 15px; }
   .about { padding: 28px 0 55px; }
+  .education { padding-bottom: 45px; }
+  .education-grid { grid-template-columns: 1fr; gap: 9px; }
+  .education-card { min-height: 0; padding: 15px; }
   .about-grid { grid-template-columns: 1fr; gap: 17px; }
   .about-grid > div > p { margin-bottom: 10px; }
   .stack-groups { gap: 13px; }
