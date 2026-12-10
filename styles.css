@@ -135,9 +135,13 @@ h1 {
 .education { width: min(100% - 64px, 850px); margin: 0 auto; padding: 0 0 62px; }
 .education > h2 { margin: 0 0 17px; font-size: clamp(26px, 3.5vw, 34px); letter-spacing: -.035em; }
 .education-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-.education-card { min-height: 116px; padding: 17px; border: 1px solid var(--rule); border-radius: 10px; background: color-mix(in srgb, var(--paper) 73%, white); }
+.education-card { min-height: 160px; padding: 17px; border: 1px solid var(--rule); border-radius: 10px; background: color-mix(in srgb, var(--paper) 73%, white); }
+.institution-logo { display: block; width: auto; max-width: 160px; height: 38px; margin: 0 0 14px; object-fit: contain; object-position: left center; }
+.institution-logo.euridis-logo { width: 54px; height: 54px; }
 .education-card h3 { margin: 0 0 10px; font-size: 14px; line-height: 1.35; letter-spacing: -.015em; }
 .education-card p { margin: 0; color: var(--muted); font-size: 11px; }
+.institution-logo-credit { display: inline-block; margin-top: 8px; color: var(--muted); font-size: 9px; text-decoration: none; }
+.institution-logo-credit:hover { color: var(--accent); text-decoration: underline; }
 .stack-groups { display: grid; gap: 15px; }
 .stack-groups h3 { margin: 0 0 3px; font-size: 13px; letter-spacing: -.01em; }
 .stack-teaser h3 { margin: 0 0 5px; font-size: 16px; }
