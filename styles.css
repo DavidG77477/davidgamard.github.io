@@ -134,12 +134,14 @@ h1 {
 .years-note { margin-top: 14px; max-width: 280px; }
 .education { width: min(100% - 64px, 850px); margin: 0 auto; padding: 0 0 62px; }
 .education > h2 { margin: 0 0 17px; font-size: clamp(26px, 3.5vw, 34px); letter-spacing: -.035em; }
-.education-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-.education-card { min-height: 160px; padding: 17px; border: 1px solid var(--rule); border-radius: 10px; background: color-mix(in srgb, var(--paper) 73%, white); }
-.institution-logo { display: block; width: auto; max-width: 160px; height: 38px; margin: 0 0 14px; object-fit: contain; object-position: left center; }
-.institution-logo.euridis-logo { width: 54px; height: 54px; }
-.education-card h3 { margin: 0 0 10px; font-size: 14px; line-height: 1.35; letter-spacing: -.015em; }
-.education-card p { margin: 0; color: var(--muted); font-size: 11px; }
+.education-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.education-card { display: flex; min-height: 190px; flex-direction: column; padding: 20px; border: 1px solid var(--rule); border-radius: 12px; background: color-mix(in srgb, var(--paper) 73%, white); transition: transform .18s ease, border-color .18s ease, background .18s ease; }
+.education-card:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--accent) 35%, var(--rule)); background: color-mix(in srgb, var(--paper) 58%, white); }
+.institution-logo-frame { display: flex; width: 100%; height: 56px; align-items: center; margin-bottom: 17px; }
+.institution-logo { display: block; width: auto; max-width: 176px; max-height: 42px; object-fit: contain; object-position: left center; }
+.institution-logo.euridis-logo { width: 56px; height: 56px; object-fit: contain; mix-blend-mode: multiply; }
+.education-card h3 { margin: 0 0 12px; font-size: 15px; line-height: 1.4; letter-spacing: -.02em; }
+.education-card p { margin: auto 0 0; color: var(--muted); font-size: 11px; }
 .institution-logo-credit { display: inline-block; margin-top: 8px; color: var(--muted); font-size: 9px; text-decoration: none; }
 .institution-logo-credit:hover { color: var(--accent); text-decoration: underline; }
 .stack-groups { display: grid; gap: 15px; }
