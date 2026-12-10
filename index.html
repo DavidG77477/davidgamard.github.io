@@ -1,490 +1,146 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>David Gamard - Data Science Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <!--box icons-->
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-<style>
-  .content ul li{
-    font-size: 14px;
-  }
-</style>
-  </head>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f2eb">
+  <meta name="description" content="David Gamard's AI engineering learning projects: assistants, retrieval, and tool-using agents.">
+  <title>David Gamard — AI Engineering</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
 <body>
+  <header class="site-header">
+    <a class="nameplate" href="#top"><img class="nameplate-photo" src="david-gamard.jpg" alt="">David Gamard <span>/ AI engineering</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="stack.html">Stack</a>
+      <a href="#contact">Contact</a>
+      <a href="https://github.com/DavidG77477" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </nav>
+  </header>
 
-    <!--header design-->
-    <header class="header">
-        <a href="#" class="logo">David.</a>
-
-
-        <div class="bx bx-menu" id="menu-icon"></div>
-
-        <nav class="navbar">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#education">Education</a>
-            <a href="#skills">Skills</a>
-            <a href="#Projects">Projects</a>
-
-            <span class="active-nav"></span>
-        </nav>
-    </header>
-    
-    <!--home section design-->
-    <section class="home" id="home">
-        <div class="home-content">
-            <h1><span>DAVID GAMARD</span><br><span class="accent-text">Data Scientist/ML Engineer</span><br>4+ Years Experience</h1>
-            <p>Experienced in Python, SQL, Spark, and machine learning, with a proven ability to transform complex, fragmented datasets into predictive models and actionable insights. Skilled in data preprocessing, feature engineering, ETL automation, and model deployment.</p>
-
-            <div class="btn-box">
-                <a href="#Projects" class="btn btn-primary">View Projects</a>
-                <a href="#about" class="btn btn-secondary">Learn More</a>
-            </div>
-
-            <div class="home-sci">
-                <a href="mailto:gamarddavid5@gmail.com" title="Email"><i class='bx bxl-gmail'></i></a>
-                <a href="https://github.com/DavidG77477" title="GitHub" target="_blank"><i class='bx bxl-github'></i></a>
-                <a href="https://www.linkedin.com/in/david-gamard-b65a1116a/" title="LinkedIn" target="_blank"><i class='bx bxl-linkedin'></i></a>
-            </div>
+  <main id="top">
+    <section class="intro" id="about">
+      <div class="intro-lead">
+        <div class="intro-text">
+          <h1>Hi, I’m David.</h1>
+          <div class="intro-copy">
+            <p>I’m passionate about AI and how it can help businesses solve real problems. I enjoy building practical tools that make everyday work easier, from document assistants to AI agents.</p>
+            <p>Here are a few projects I’ve built while exploring what AI can do.</p>
+          </div>
+          <a class="text-link" href="#projects">Browse the projects <span>↓</span></a>
         </div>
+        <img class="profile-photo" src="david-gamard.jpg" alt="Portrait of David Gamard" width="400" height="400">
+      </div>
     </section>
 
-    <!--about section design-->
-    <section class="about" id="about">
-        <div class="about-hero">
-            <div class="about-profile-img">
-                <img src="./images/picofme.png" alt="David Gamard">
-            </div>
-            <h1 class="about-title">DAVID GAMARD<br><span class="about-subtitle">DATA SCIENCE PORTFOLIO</span></h1>
-            <p class="about-description">Data Scientist/Engineer | 4+ years experience. Experienced in Python, SQL, Spark, and machine learning, with a proven ability to transform complex, fragmented datasets into predictive models and actionable insights. Skilled in data preprocessing, feature engineering, ETL automation, and model deployment, as well as dashboarding with Power BI/Tableau to communicate results to stakeholders.</p>
-            <div class="about-contact-info">
-                <p><i class='bx bx-phone'></i> (832) 865-3382 | <i class='bx bx-envelope'></i> gamarddavid5@gmail.com</p>
-                <p><i class='bx bx-map'></i> Stafford, TX 77477</p>
-            </div>
-            <div class="about-social">
-                <a href="https://github.com/DavidG77477" class="social-handle" target="_blank">GitHub</a> |
-                <a href="https://www.linkedin.com/in/david-gamard-b65a1116a/" class="social-handle" target="_blank">LinkedIn</a>
-            </div>
-        </div>
+    <section class="projects" id="projects">
+      <div class="section-heading">
+        <div><h2>Seven projects</h2></div>
+        <p>Each entry says what the code does and links to the repository.</p>
+      </div>
 
-        <div class="about-details">
-            <h2 class="heading">About <span>Me</span></h2>
-            <div class="about-container">
-                <div class="about-content">
-                    <h3>Hi, I'm David</h3>
-                    <p>Data Scientist with a strong track record of improving decision-making, optimizing business performance, and delivering data-driven growth strategies. Experienced in developing and automating scalable data pipelines, engineering predictive features, and building machine learning models including regression, classification, and ensemble methods.</p>
-                    
-                    <p>I specialize in transforming complex, fragmented datasets into predictive models and actionable insights. My expertise spans data preprocessing, feature engineering, ETL automation, model deployment, and creating interactive dashboards to communicate results to stakeholders effectively.</p>
-                    
-                    <p>Do you want to work together? Please reach out to me by e-mail or phone.</p>
-                    
-                    <div class="btn-box btns">
-                        <a href="David_gamard.pdf" class="btn btn-primary">View CV</a>
-                    </div>
-                </div>
-            </div>
-        </div>
+      <div class="project-list">
+        <article class="project" data-project="insurellm">
+          <div class="project-mark"></div>
+          <div class="project-content">
+            <h3>Insurellm</h3>
+            <p>Ask questions about a fictional insurance company. The assistant retrieves related text and shows those passages beside its response.</p>
+            <div class="tech-list" aria-label="Technologies used"></div>
+            <a class="repo-link" href="https://github.com/DavidG77477/insurellm-rag-assistant" target="_blank" rel="noreferrer">View code <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="project" data-project="deep-research">
+          <div class="project-mark"></div>
+          <div class="project-content">
+            <h3>Deep Research</h3>
+            <p>It starts with a plan, sends queries to search, then drafts a report from the sources it collects.</p>
+            <div class="tech-list" aria-label="Technologies used"></div>
+            <a class="repo-link" href="https://github.com/DavidG77477/multi-agent-deep-research" target="_blank" rel="noreferrer">View code <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="project" data-project="sidekick">
+          <div class="project-mark"></div>
+          <div class="project-content">
+            <h3>LangGraph Sidekick</h3>
+            <p>The agent tries the task, checks its result against success criteria, and can try again. Sensitive actions wait for approval.</p>
+            <div class="tech-list" aria-label="Technologies used"></div>
+            <a class="repo-link" href="https://github.com/DavidG77477/langgraph-sidekick" target="_blank" rel="noreferrer">View code <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="project" data-project="market">
+          <div class="project-mark"></div>
+          <div class="project-content">
+            <h3>Market Simulation</h3>
+            <p>Agents use MCP tools to read a simulated stock market and interact with paper-trading accounts. No live trades are placed.</p>
+            <div class="tech-list" aria-label="Technologies used"></div>
+            <a class="repo-link" href="https://github.com/DavidG77477/mcp-market-simulation-agent" target="_blank" rel="noreferrer">View code <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="project" data-project="price">
+          <div class="project-mark"></div>
+          <div class="project-content">
+            <h3>The Price Is Right</h3>
+            <p>Different agents estimate item values, then look for offers below those estimates. The project also compares estimates with a conventional model.</p>
+            <div class="tech-list" aria-label="Technologies used"></div>
+            <a class="repo-link" href="https://github.com/DavidG77477/agentic-price-deal-finder" target="_blank" rel="noreferrer">View code <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="project" data-project="airline">
+          <div class="project-mark"></div>
+          <div class="project-content">
+            <h3>Airline Assistant</h3>
+            <p>Two function tools read or update sample ticket prices in SQLite while the assistant handles the conversation.</p>
+            <div class="tech-list" aria-label="Technologies used"></div>
+            <a class="repo-link" href="https://github.com/DavidG77477/airline-ai-assistant" target="_blank" rel="noreferrer">View code <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="project" data-project="twin">
+          <div class="project-mark"></div>
+          <div class="project-content">
+            <h3>Professional AI Twin</h3>
+            <p>A profile-based chatbot starter. The profile is blank so its owner can add information they choose to share.</p>
+            <div class="tech-list" aria-label="Technologies used"></div>
+            <a class="repo-link" href="https://github.com/DavidG77477/digital-twin-ai-assistant" target="_blank" rel="noreferrer">View code <span>↗</span></a>
+          </div>
+        </article>
+      </div>
     </section>
 
-
-<!--Education section design-->
-<section class="education" id="education">
-    <h2 class="heading">My <span>Journey</span></h2>
-
-    <div class="education-row">
-        <!-- Education Column -->
-        <div class="education-column">
-            <h3 class="title"> Education</h3>
-            <div class="education-box">
-                <div class="education-content">
-                    <div class="content">
-                        <div class="year"><i class='bx bxs-calendar'></i> September 2021 – May 2023</div>
-                        <h3>Bachelor of Science in Computer Science</h3>
-                        <p>North American University - Houston, Texas</p>
-                        <p><strong>Majors:</strong> Database systems, Data Analytics</p>
-                    </div>
-                </div>
-
-                <div class="education-content">
-                    <div class="content">
-                        <div class="year"><i class='bx bxs-calendar'></i> May 2026</div>
-                        <h3>Bachelor Degree in Information System</h3>
-                        <p>ENSAI (National School of Statistics and Information Analysis) – Online, Bruz, France</p>
-                        <p><strong>Majors:</strong> Data Science, Machine Learning</p>
-                    </div>
-                </div>
-
-                <div class="education-content">
-                    <div class="content">
-                        <div class="year"><i class='bx bxs-calendar'></i> August 2025</div>
-                        <h3>Professional Certificate in Business Engineering</h3>
-                        <p>Euridis Business School – Remote</p>
-                        <p><strong>Major:</strong> Business Analysis</p>
-                    </div>
-                </div>
-            </div>
+    <section class="about" id="stack">
+      <div class="about-grid">
+        <div>
+          <h2>6 years in AI, ML<br>and data systems.</h2>
+          <p class="years-note">Experience across applied AI, machine learning, analytics engineering and data platforms.</p>
         </div>
-
-        <!-- Experience Column -->
-        <div class="education-column">
-            <h3 class="title"> Experience</h3>
-            <div class="education-box">
-                <div class="education-content">
-                    <div class="content">
-                        <div class="year"><i class='bx bxs-calendar'></i> July 2025 – December 2025</div>
-                        <h3>Data Scientist</h3>
-                        <p>World Affairs Council – Houston, TX</p>
-                        <ul>
-                            <li>Developed and automated scalable data pipelines using Python, SQL, Apache Spark, and Airflow, integrating 8+ heterogeneous data sources, ensuring high-quality, reproducible datasets for advanced analytics.</li>
-                            <li>Engineered 25+ predictive features and built machine learning models including regression, classification, and ensemble methods, leveraging scikit-learn, XGBoost, and LightGBM to forecast engagement patterns and optimize business strategies.</li>
-                            <li>Implemented model evaluation, hyperparameter tuning, and cross-validation to ensure robust, production-ready predictive solutions.</li>
-                            <li>Delivered ML-driven insights through interactive dashboards (Power BI/Tableau) and automated reporting, accelerating data-informed decision-making by 29%.</li>
-                            <li>Applied version control (Git), experiment tracking (MLflow), and reproducible workflows to support collaboration and scalable deployment of predictive models.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="education-content">
-                    <div class="content">
-                        <div class="year"><i class='bx bxs-calendar'></i> June 2023 – July 2025</div>
-                        <h3>Data Scientist</h3>
-                        <p>Vector Marketing – Houston, TX</p>
-                        <ul>
-                            <li>Developed statistical and machine learning forecasting models and analytics features (20+ engineered metrics) to predict regional sales trends, increasing accuracy of performance projections.</li>
-                            <li>Implemented end-to-end data pipelines using Python, SQL, Apache Spark, and Airflow, automating ETL and feature engineering processes, reducing manual data handling by 40%.</li>
-                            <li>Built interactive dashboards and visualizations with Tableau and Power BI to communicate insights to regional leadership, driving a 19% increase in monthly sales across key markets through data-driven decision-making.</li>
-                            <li>Applied model monitoring, hyperparameter tuning, and version control (Git, MLflow) to ensure reproducibility, scalability, and continuous improvement of predictive models.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="education-content">
-                    <div class="content">
-                        <div class="year"><i class='bx bxs-calendar'></i> 2021 – 2023</div>
-                        <h3>Associate Data Scientist / ML Engineering</h3>
-                        <p>North American University – Stafford, Texas</p>
-                        <ul>
-                            <li>Designed and maintained campus-wide data pipelines integrating SIS, LMS, CRM and finance datasets to support reporting and analytics, improving data consistency by 15% and stabilizing refresh reliability to 95%.</li>
-                            <li>Prepared analysis-ready datasets (cleaning, transformation, feature preparation) for dashboards and internal research insights, reducing preparation time for monthly reports by 20%.</li>
-                            <li>Developed Python/SQL scripts to automate recurring data tasks, increasing consistency and reducing manual errors, lowering manual errors and rework by 25% across Institutional Research and Student Success teams.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
+        <div class="stack-teaser">
+          <h3>Tools I use to build and ship AI.</h3>
+          <p>Models, agent frameworks, cloud platforms and the data systems behind them.</p>
+          <a class="text-link" href="stack.html">Explore my stack <span>↗</span></a>
         </div>
-    </div>
-</section>
-
-<!--skills section design-->
-<section class="skills" id="skills">
-    <h2 class="heading"> My <span>Skills</span></h2>
-
-    <div class="skills-row">
-        <div class="skills-column stack-programming">
-            <h3 class="title">Programming & Languages</h3>
-
-            <div class="skills-box">
-                <div class="skills-content skills-pills">
-                    <span class="skill-badge skill-programming">
-                        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/python.svg" alt="Python" class="skill-icon">
-                        <span>Python</span>
-                    </span>
-                    <span class="skill-badge skill-programming">
-                        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/mysql.svg" alt="SQL" class="skill-icon">
-                        <span>SQL</span>
-                    </span>
-                    <span class="skill-badge skill-programming">
-                        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/java.svg" alt="Java" class="skill-icon">
-                        <span>Java</span>
-                    </span>
-                    <span class="skill-badge skill-programming">
-                        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/javascript.svg" alt="JavaScript" class="skill-icon">
-                        <span>JavaScript / HTML / CSS</span>
-                    </span>
-                    <span class="skill-badge skill-programming">
-                        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/php.svg" alt="PHP" class="skill-icon">
-                        <span>PHP</span>
-                    </span>
-                </div>
-            </div>
-        </div>
-
-        <div class="skills-column stack-datascience">
-            <h3 class="title">Data Science & ML Tools</h3>
-
-            <div class="skills-box">
-                <div class="skills-content skills-pills">
-                    <span class="skill-badge skill-datascience">
-                        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/scikitlearn.svg" alt="Machine Learning" class="skill-icon">
-                        <span>Machine Learning (scikit-learn, XGBoost, LightGBM)</span>
-                    </span>
-                    <span class="skill-badge skill-datascience">
-                        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/apachespark.svg" alt="Apache Spark" class="skill-icon">
-                        <span>Apache Spark</span>
-                    </span>
-                    <span class="skill-badge skill-datascience">
-                        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/microsoftpowerbi.svg" alt="Power BI" class="skill-icon">
-                        <span>Power BI / Tableau</span>
-                    </span>
-                    <span class="skill-badge skill-datascience">
-                        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/pandas.svg" alt="Pandas" class="skill-icon">
-                        <span>Pandas / Matplotlib</span>
-                    </span>
-                    <span class="skill-badge skill-datascience">
-                        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/apacheairflow.svg" alt="Airflow" class="skill-icon">
-                        <span>ETL Automation (Airflow)</span>
-                    </span>
-                </div>
-            </div>
-        </div>
-
-        <div class="skills-column stack-cloud">
-            <h3 class="title">Databases & Cloud</h3>
-
-            <div class="skills-box">
-                <div class="skills-content skills-pills">
-                    <span class="skill-badge skill-cloud">
-                        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/postgresql.svg" alt="PostgreSQL" class="skill-icon">
-                        <span>PostgreSQL / MySQL / SQLite</span>
-                    </span>
-                    <span class="skill-badge skill-cloud">
-                        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/amazonaws.svg" alt="AWS" class="skill-icon">
-                        <span>AWS / Microsoft Azure</span>
-                    </span>
-                    <span class="skill-badge skill-cloud">
-                        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/spring.svg" alt="Spring Boot" class="skill-icon">
-                        <span>REST APIs / Spring Boot</span>
-                    </span>
-                    <span class="skill-badge skill-cloud">
-                        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/github.svg" alt="Git" class="skill-icon">
-                        <span>Git / GitHub / MLflow</span>
-                    </span>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-    <!-- Portfolio Projects Section -->
-    <section class="Projects" id="Projects">
-  <h2 class="heading"> Industry <span>Certifications</span></h2>
-
-  <div class="Projects-container">
-    <!-- 1. Ecommerce Project -->
-    <div class="Projects-box">
-      <div class="Projects-layer">
-        <h4>IBM Data Analyst</h4>
-        <a href="./images/Certificate.pdf"><i class='bx bx-link-external'></i></a>
       </div>
-    </div>
+    </section>
 
-    <!-- 2. Fake Bills Detector -->
-    <div class="Projects-box">
-      <div class="Projects-layer">
-        <h4> Google Data Analytics</h4>
-        <a href="./images/Google certificate.pdf"><i class='bx bx-link-external'></i></a>
+    <section class="contact" id="contact">
+      <div class="contact-row">
+        <div><h2>Get in touch.</h2><a class="phone-link" href="tel:+18324131804">+1 832-413-1804</a></div>
+        <a class="email-button" href="mailto:gamarddavid6@gmail.com">Email David <span>↗</span></a>
       </div>
-    </div>
+    </section>
+  </main>
 
-
-
-
-
-  </div>
-</section>
-    
-    <!-- Portfolio Projects Section -->
-    <section class="Projects" id="Projects">
-  <h2>Recent Work</h2>
-
-  <div class="Projects-container">
-    <!-- 1. Ecommerce Project -->
-    <div class="Projects-box">
-      <div class="Projects-layer">
-        <h4>Ecommerce Project</h4>
-        <a href="https://github.com/DavidG77477/Ecommerce-project"><i class='bx bx-link-external'></i></a>
-      </div>
-    </div>
-
-    <!-- 2. Fake Bills Detector -->
-    <div class="Projects-box">
-      <div class="Projects-layer">
-        <h4>Fake Bills Detector</h4>
-        <a href="https://github.com/DavidG77477/Fake-bills-detector"><i class='bx bx-link-external'></i></a>
-      </div>
-    </div>
-
-    <!-- 3. Gender Equality Indicators with KNIME -->
-    <div class="Projects-box" data-category="data-analyst">
-      <div class="Projects-layer">
-        <h4>Gender Equality Indicators</h4>
-        <a href="https://github.com/DavidG77477/Gender-Equality-Indicators-wit-KNIME"><i class='bx bx-link-external'></i></a>
-      </div>
-    </div>
-
-    <!-- 4. Library Study -->
-    <div class="Projects-box" data-category="data-analyst">
-      <div class="Projects-layer">
-        <h4>Library Study</h4>
-        <a href="https://github.com/DavidG77477/Library-Study"><i class='bx bx-link-external'></i></a>
-      </div>
-    </div>
-
-    <!-- 5. Logistic Dashboard -->
-    <div class="Projects-box" data-category="data-analyst">
-      <div class="Projects-layer">
-        <h4>Logistic Dashboard</h4>
-        <a href="https://github.com/DavidG77477/Logistic-Dashboard"><i class='bx bx-link-external'></i></a>
-      </div>
-    </div>
-
-    <!-- 6. Public Health Study -->
-    <div class="Projects-box" data-category="data-analyst">
-      <div class="Projects-layer">
-        <h4>Public Health Study</h4>
-        <a href="https://github.com/DavidG77477/Public-health-study"><i class='bx bx-link-external'></i></a>
-      </div>
-    </div>
-
-    <!-- 7. Real Estate Project -->
-    <div class="Projects-box" data-category="data-analyst">
-      <div class="Projects-layer">
-        <h4>Real Estate Analysis</h4>
-        <a href="https://github.com/DavidG77477/RealEstate-project"><i class='bx bx-link-external'></i></a>
-      </div>
-    </div>
-
-    <!-- 8. Sanitorial International PMO -->
-    <div class="Projects-box" data-category="data-analyst">
-      <div class="Projects-layer">
-        <h4>Sanitorial International PMO</h4>
-        <a href="https://github.com/DavidG77477/Sanitoral-international-PMO"><i class='bx bx-link-external'></i></a>
-      </div>
-    </div>
-
-    <!-- 9. Tech Salary -->
-    <div class="Projects-box" data-category="data-analyst">
-      <div class="Projects-layer">
-        <h4>Tech Salary Analysis</h4>
-        <a href="https://github.com/DavidG77477/Tech-Salary"><i class='bx bx-link-external'></i></a>
-      </div>
-    </div>
-
-    <!-- 10. Video Games Project -->
-    <div class="Projects-box" data-category="data-analyst">
-      <div class="Projects-layer">
-        <h4>Video Games Project</h4>
-        <a href="https://github.com/DavidG77477/Video-Games-project"><i class='bx bx-link-external'></i></a>
-      </div>
-    </div>
-
-    <!-- Breast Cancer Prediction -->
-    <div class="Projects-box" data-category="data-scientist">
-      <div class="Projects-layer">
-        <h4>Breast Cancer Prediction</h4>
-        <a href="https://github.com/DavidG77477/breast-cancer-prediction"><i class='bx bx-link-external'></i></a>
-      </div>
-    </div>
-
-    <!-- Diamond Price Prediction -->
-    <div class="Projects-box" data-category="data-scientist">
-      <div class="Projects-layer">
-        <h4>Diamond Price Prediction</h4>
-        <a href="https://github.com/DavidG77477/diamond-price-prediction"><i class='bx bx-link-external'></i></a>
-      </div>
-    </div>
-
-    <!-- E-Commerce Delivery Prediction -->
-    <div class="Projects-box" data-category="data-scientist">
-      <div class="Projects-layer">
-        <h4>E-Commerce Delivery Prediction</h4>
-        <a href="https://github.com/DavidG77477/ecommerce-delivery-prediction"><i class='bx bx-link-external'></i></a>
-      </div>
-    </div>
-
-    <!-- Fruits Classification -->
-    <div class="Projects-box" data-category="data-scientist">
-      <div class="Projects-layer">
-        <h4>Fruits Classification</h4>
-        <a href="https://github.com/DavidG77477/fruits-classification"><i class='bx bx-link-external'></i></a>
-      </div>
-    </div>
-
-    <!-- Heart Stroke Prediction -->
-    <div class="Projects-box" data-category="data-scientist">
-      <div class="Projects-layer">
-        <h4>Heart Stroke Prediction</h4>
-        <a href="https://github.com/DavidG77477/heart-stroke-prediction"><i class='bx bx-link-external'></i></a>
-      </div>
-    </div>
-
-    <!-- International Debt Analysis -->
-    <div class="Projects-box" data-category="data-analyst">
-      <div class="Projects-layer">
-        <h4>International Debt Analysis</h4>
-        <a href="https://github.com/DavidG77477/international-debt-analysis"><i class='bx bx-link-external'></i></a>
-      </div>
-    </div>
-
-    <!-- Seattle Buildings Energy Prediction -->
-    <div class="Projects-box" data-category="data-scientist">
-      <div class="Projects-layer">
-        <h4>Seattle Buildings Energy Prediction</h4>
-        <a href="https://github.com/DavidG77477/seattle-buildings-energy-prediction"><i class='bx bx-link-external'></i></a>
-      </div>
-    </div>
-
-    <!-- Red Wine Quality Prediction -->
-    <div class="Projects-box" data-category="data-scientist">
-      <div class="Projects-layer">
-        <h4>Red Wine Quality Prediction</h4>
-        <a href="https://github.com/DavidG77477/red-wine-quality-prediction"><i class='bx bx-link-external'></i></a>
-      </div>
-    </div>
-
-    <!-- SFR Data Analysis -->
-    <div class="Projects-box" data-category="data-analyst">
-      <div class="Projects-layer">
-        <h4>SFR Data Analysis</h4>
-        <a href="https://github.com/DavidG77477/sfr-data-analysis"><i class='bx bx-link-external'></i></a>
-      </div>
-    </div>
-
-    <!-- E-Commerce Customer Segmentation -->
-    <div class="Projects-box" data-category="data-analyst">
-      <div class="Projects-layer">
-        <h4>E-Commerce Customer Segmentation</h4>
-        <a href="https://github.com/DavidG77477/ecommerce-customer-segmentation"><i class='bx bx-link-external'></i></a>
-      </div>
-    </div>
-
-    <!-- Consumer Goods Classification -->
-    <div class="Projects-box" data-category="data-scientist">
-      <div class="Projects-layer">
-        <h4>Consumer Goods Classification</h4>
-        <a href="https://github.com/DavidG77477/consumer-goods-classification"><i class='bx bx-link-external'></i></a>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-    <!--footer design-->
-    <footer class="footer">
-        <div class="footer-text">
-            <p>David Gamard | 832-865-3382 | gamarddavid5@gmail.com</p>
-        </div>
-
-        <div class="footer-iconTop">
-            <a href="#"><i class="bx bx-up-arrow-alt"></i></a>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+  <footer class="site-footer">
+    <span>David Gamard</span>
+    <span>AI engineering · Personal projects</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
